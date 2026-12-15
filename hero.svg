@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#141033"/></linearGradient>
+<linearGradient id="n" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="600" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<style>.s{font-family:Segoe UI,Helvetica,Arial,sans-serif}.m{font-family:Consolas,Menlo,monospace;font-size:17px}
+.in{animation:in .7s ease both}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.1}}
+.fl{stroke-dasharray:6 10;animation:fl 1.5s linear infinite}@keyframes fl{to{stroke-dashoffset:-32}}
+.cur{animation:tw 1s steps(1) infinite}</style>
+<rect width="1200" height="420" rx="20" fill="url(#bg)"/>
+<circle class="tw" cx="678" cy="92" r="1.4" fill="#8b9cff" style="animation-delay:2.0s"/>
+<circle class="tw" cx="163" cy="289" r="1" fill="#8b9cff" style="animation-delay:1.1s"/>
+<circle class="tw" cx="133" cy="274" r="1" fill="#8b9cff" style="animation-delay:0.1s"/>
+<circle class="tw" cx="903" cy="229" r="1" fill="#8b9cff" style="animation-delay:0.7s"/>
+<circle class="tw" cx="1143" cy="232" r="1" fill="#8b9cff" style="animation-delay:2.5s"/>
+<circle class="tw" cx="268" cy="129" r="2" fill="#8b9cff" style="animation-delay:1.9s"/>
+<circle class="tw" cx="141" cy="310" r="2" fill="#8b9cff" style="animation-delay:1.2s"/>
+<circle class="tw" cx="467" cy="38" r="2" fill="#8b9cff" style="animation-delay:2.6s"/>
+<circle class="tw" cx="608" cy="229" r="1" fill="#8b9cff" style="animation-delay:1.6s"/>
+<circle class="tw" cx="1184" cy="172" r="2" fill="#8b9cff" style="animation-delay:2.4s"/>
+<circle class="tw" cx="385" cy="67" r="2" fill="#8b9cff" style="animation-delay:1.7s"/>
+<circle class="tw" cx="399" cy="205" r="1" fill="#8b9cff" style="animation-delay:1.6s"/>
+<circle class="tw" cx="143" cy="303" r="1" fill="#8b9cff" style="animation-delay:1.9s"/>
+<circle class="tw" cx="1031" cy="363" r="2" fill="#8b9cff" style="animation-delay:1.3s"/>
+<circle class="tw" cx="658" cy="253" r="2" fill="#8b9cff" style="animation-delay:2.8s"/>
+<circle class="tw" cx="755" cy="168" r="1" fill="#8b9cff" style="animation-delay:2.4s"/>
+<circle class="tw" cx="514" cy="56" r="2" fill="#8b9cff" style="animation-delay:0.9s"/>
+<circle class="tw" cx="1028" cy="190" r="2" fill="#8b9cff" style="animation-delay:1.3s"/>
+<circle class="tw" cx="164" cy="75" r="2" fill="#8b9cff" style="animation-delay:1.3s"/>
+<circle class="tw" cx="715" cy="92" r="1.4" fill="#8b9cff" style="animation-delay:1.3s"/>
+<circle class="tw" cx="173" cy="300" r="2" fill="#8b9cff" style="animation-delay:2.4s"/>
+<circle class="tw" cx="657" cy="189" r="2" fill="#8b9cff" style="animation-delay:1.1s"/>
+<circle class="tw" cx="1032" cy="311" r="1.4" fill="#8b9cff" style="animation-delay:0.2s"/>
+<circle class="tw" cx="206" cy="153" r="1.4" fill="#8b9cff" style="animation-delay:2.1s"/>
+<circle class="tw" cx="148" cy="46" r="2" fill="#8b9cff" style="animation-delay:2.1s"/>
+<circle class="tw" cx="927" cy="160" r="2" fill="#8b9cff" style="animation-delay:1.2s"/>
+<circle class="tw" cx="725" cy="26" r="1.4" fill="#8b9cff" style="animation-delay:1.1s"/>
+<circle class="tw" cx="254" cy="267" r="1" fill="#8b9cff" style="animation-delay:0.7s"/>
+<circle class="tw" cx="603" cy="81" r="2" fill="#8b9cff" style="animation-delay:0.7s"/>
+<circle class="tw" cx="815" cy="269" r="1" fill="#8b9cff" style="animation-delay:0.5s"/>
+<circle class="tw" cx="837" cy="296" r="1.4" fill="#8b9cff" style="animation-delay:2.7s"/>
+<circle class="tw" cx="896" cy="296" r="1.4" fill="#8b9cff" style="animation-delay:2.1s"/>
+<circle class="tw" cx="749" cy="364" r="1.4" fill="#8b9cff" style="animation-delay:2.9s"/>
+<circle class="tw" cx="324" cy="57" r="1" fill="#8b9cff" style="animation-delay:0.5s"/>
+<circle class="tw" cx="492" cy="21" r="1.4" fill="#8b9cff" style="animation-delay:2.5s"/>
+<circle class="tw" cx="388" cy="149" r="1.4" fill="#8b9cff" style="animation-delay:0.0s"/>
+<circle class="tw" cx="873" cy="288" r="1.4" fill="#8b9cff" style="animation-delay:1.8s"/>
+<circle class="tw" cx="667" cy="79" r="2" fill="#8b9cff" style="animation-delay:2.6s"/>
+<circle class="tw" cx="125" cy="248" r="2" fill="#8b9cff" style="animation-delay:2.4s"/>
+<circle class="tw" cx="818" cy="218" r="1.4" fill="#8b9cff" style="animation-delay:1.2s"/>
+<circle class="tw" cx="1001" cy="339" r="1.4" fill="#8b9cff" style="animation-delay:0.2s"/>
+<circle class="tw" cx="152" cy="121" r="1.4" fill="#8b9cff" style="animation-delay:0.5s"/>
+<circle class="tw" cx="711" cy="322" r="1" fill="#8b9cff" style="animation-delay:0.3s"/>
+<circle class="tw" cx="1175" cy="92" r="2" fill="#8b9cff" style="animation-delay:0.3s"/>
+<circle class="tw" cx="759" cy="329" r="1" fill="#8b9cff" style="animation-delay:0.2s"/>
+<circle class="tw" cx="440" cy="329" r="1.4" fill="#8b9cff" style="animation-delay:0.4s"/>
+<circle class="tw" cx="531" cy="192" r="2" fill="#8b9cff" style="animation-delay:1.1s"/>
+<circle class="tw" cx="266" cy="74" r="1.4" fill="#8b9cff" style="animation-delay:3.0s"/>
+<circle class="tw" cx="969" cy="260" r="1.4" fill="#8b9cff" style="animation-delay:0.9s"/>
+<circle class="tw" cx="310" cy="67" r="2" fill="#8b9cff" style="animation-delay:1.0s"/>
+<circle class="tw" cx="557" cy="260" r="2" fill="#8b9cff" style="animation-delay:0.5s"/>
+<circle class="tw" cx="62" cy="120" r="2" fill="#8b9cff" style="animation-delay:1.1s"/>
+<circle class="tw" cx="1127" cy="28" r="2" fill="#8b9cff" style="animation-delay:0.9s"/>
+<circle class="tw" cx="201" cy="371" r="1.4" fill="#8b9cff" style="animation-delay:1.6s"/>
+<circle class="tw" cx="357" cy="197" r="1" fill="#8b9cff" style="animation-delay:1.6s"/>
+<circle class="tw" cx="1044" cy="183" r="2" fill="#8b9cff" style="animation-delay:0.7s"/>
+<circle class="tw" cx="414" cy="137" r="1.4" fill="#8b9cff" style="animation-delay:2.2s"/>
+<circle class="tw" cx="479" cy="117" r="2" fill="#8b9cff" style="animation-delay:1.5s"/>
+<circle class="tw" cx="74" cy="29" r="1.4" fill="#8b9cff" style="animation-delay:1.4s"/>
+<circle class="tw" cx="411" cy="369" r="2" fill="#8b9cff" style="animation-delay:2.9s"/>
+<circle class="tw" cx="930" cy="385" r="1.4" fill="#8b9cff" style="animation-delay:2.9s"/>
+<circle class="tw" cx="761" cy="56" r="1" fill="#8b9cff" style="animation-delay:0.3s"/>
+<circle class="tw" cx="977" cy="115" r="1.4" fill="#8b9cff" style="animation-delay:0.6s"/>
+<circle class="tw" cx="18" cy="260" r="2" fill="#8b9cff" style="animation-delay:1.0s"/>
+<circle class="tw" cx="188" cy="353" r="1" fill="#8b9cff" style="animation-delay:2.7s"/>
+<circle class="tw" cx="423" cy="259" r="1" fill="#8b9cff" style="animation-delay:1.3s"/>
+<circle class="tw" cx="695" cy="59" r="2" fill="#8b9cff" style="animation-delay:1.2s"/>
+<circle class="tw" cx="837" cy="395" r="1" fill="#8b9cff" style="animation-delay:2.2s"/>
+<circle class="tw" cx="363" cy="80" r="1" fill="#8b9cff" style="animation-delay:0.5s"/>
+<circle class="tw" cx="968" cy="350" r="1" fill="#8b9cff" style="animation-delay:1.8s"/>
+<g class="in" style="animation-delay:0.2s"><text class="s" x="60" y="120" fill="url(#n)" font-size="62" font-weight="800">Pratyush Mishra</text></g>
+<g class="in" style="animation-delay:0.5s"><text class="s" x="62" y="165" fill="#e5e7eb" font-size="23" font-weight="400">Software Engineer · Full-Stack &amp; Backend</text></g>
+<g class="in" style="animation-delay:0.8s"><text class="s" x="62" y="198" fill="#94a3b8" font-size="17" font-weight="400">Designing APIs. Building systems. Mentoring developers.</text></g>
+<g class="in" style="animation-delay:1.1s"><rect x="60" y="250" width="164" height="92" rx="14" fill="#ffffff" fill-opacity=".05" stroke="#22d3ee" stroke-opacity=".6"/><text class="s" x="142" y="294" text-anchor="middle" font-size="30" font-weight="700" fill="#22d3ee">5,000+</text><text class="s" x="142" y="321" text-anchor="middle" font-size="13" fill="#cbd5e1">mentored</text></g>
+<g class="in" style="animation-delay:1.3s"><rect x="240" y="250" width="164" height="92" rx="14" fill="#ffffff" fill-opacity=".05" stroke="#818cf8" stroke-opacity=".6"/><text class="s" x="322" y="294" text-anchor="middle" font-size="30" font-weight="700" fill="#818cf8">50+</text><text class="s" x="322" y="321" text-anchor="middle" font-size="13" fill="#cbd5e1">tech sessions</text></g>
+<g class="in" style="animation-delay:1.5s"><rect x="420" y="250" width="164" height="92" rx="14" fill="#ffffff" fill-opacity=".05" stroke="#f472b6" stroke-opacity=".6"/><text class="s" x="502" y="294" text-anchor="middle" font-size="30" font-weight="700" fill="#f472b6">32+</text><text class="s" x="502" y="321" text-anchor="middle" font-size="13" fill="#cbd5e1">hackathons judged</text></g>
+<rect x="660" y="60" width="480" height="300" rx="14" fill="#0b1120" stroke="#334155"/>
+<circle cx="686" cy="84" r="6" fill="#ff5f56"/>
+<circle cx="708" cy="84" r="6" fill="#ffbd2e"/>
+<circle cx="730" cy="84" r="6" fill="#27c93f"/>
+<g class="in" style="animation-delay:1.0s"><text class="m" x="686" y="132" fill="#e2e8f0" font-size="17" font-weight="400"><tspan fill="#c084fc">const</tspan> engineer = {</text></g>
+<g class="in" style="animation-delay:1.35s"><text class="m" x="708" y="160" fill="#e2e8f0" font-size="17" font-weight="400">name: <tspan fill="#86efac">"Pratyush"</tspan>,</text></g>
+<g class="in" style="animation-delay:1.7s"><text class="m" x="708" y="188" fill="#e2e8f0" font-size="17" font-weight="400">frontend: <tspan fill="#86efac">["React", "TypeScript"]</tspan>,</text></g>
+<g class="in" style="animation-delay:2.05s"><text class="m" x="708" y="216" fill="#e2e8f0" font-size="17" font-weight="400">backend: <tspan fill="#86efac">["Node.js", "Express"]</tspan>,</text></g>
+<g class="in" style="animation-delay:2.4s"><text class="m" x="708" y="244" fill="#e2e8f0" font-size="17" font-weight="400">data: <tspan fill="#86efac">["MongoDB", "MySQL"]</tspan>,</text></g>
+<g class="in" style="animation-delay:2.75s"><text class="m" x="708" y="272" fill="#e2e8f0" font-size="17" font-weight="400">focus: <tspan fill="#86efac">"System Design"</tspan>,</text></g>
+<g class="in" style="animation-delay:3.0999999999999996s"><text class="m" x="686" y="300" fill="#e2e8f0" font-size="17" font-weight="400">};</text></g>
+<rect class="cur" x="712" y="286" width="9" height="18" fill="#22d3ee"/>
+<path class="fl" d="M60 385 H1140" stroke="url(#n)" stroke-width="2" fill="none"/><path class="fl" d="M600 385 H1140" stroke="#f472b6" stroke-width="2" fill="none"/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5NDBkM2IxYS0wM2UwLTQ0YTMtYWQzNi1kMDliY2E4MzRkNjgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaAUkiTQuPf2+ocycdEs6pKAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyMWY5ODRmNi04YTljLTRiMDMtYmE2NS05MTY0NGI2YTg3OTRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6v2AdDAY60vI/DcFHyI2MwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggxprICN9OQMofpWG4kR2Y6nn2F+tolf5sCB+vckHsDnukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaM+yd2wEvTiTD+GPbKEl0HgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOEKAYrqAlq+BFIPicwe9hNTS5bpfkPHozJD/OvD4VsGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSnlZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjk0MGQzYjFhLTAzZTAtNDRhMy1hZDM2LWQwOWJjYTgzNGQ2OC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjBiOGI1MzkzLTRiZjAtNGM5Yy1iMzJmLTRiZTg1OTlhYmVkZXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDGmsgI305Ayh+lYbiRHZjqefYX62iV/mwIH69yQewOe6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggTMRHBBxbZWFZ1m0b0X0aoXmQYEgN3Hp0zI92P/JqL3uiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg8qJHFgtctIkVX2sAz5+U7xSgl85kELgstRRvS6E2hwN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCie6NEPFAcZQUvfDe6GfgwVUnb+9rT9MTGKOs4Fk5DTE8TU4MfQhzi1Ae6xudQcX68hExgbHsu0LK9q1rszpmI=</c2pa:manifest></metadata></svg>
