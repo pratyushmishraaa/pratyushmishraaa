@@ -271,21 +271,9 @@ Beyond software development, I actively contribute to the developer community.
 
 ---
 
-##  GitHub Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pratyushmishraaa&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1" />
-</p>
 
----
 
-##  GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pratyushmishraaa&hide_border=true&area=true" />
-</p>
-
----
 
 ##  Current Focus
 
