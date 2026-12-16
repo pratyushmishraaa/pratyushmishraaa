@@ -20,7 +20,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm a **Software Engineer and Technical Mentor** focused on building scalable, maintainable, and production-oriented software systems.
 
@@ -28,19 +28,19 @@ My work spans **full-stack development, backend engineering, system design, API 
 
 I enjoy understanding software beyond the implementation layer — from **requirements and architecture to scalability, reliability, performance, and maintainability**.
 
-- 💻 Building full-stack and backend applications
-- 🏗️ Designing scalable software architectures
-- ⚡ Working with React, TypeScript, Node.js and REST APIs
-- 🗄️ Designing and working with MongoDB and SQL databases
-- 🧠 Strengthening Data Structures & Algorithms
-- 🔭 Exploring System Design, HLD and scalable architectures
-- 👨‍🏫 Mentored **5,000+ students & working professionals**
-- 🏆 Judged **32+ hackathons**
-- 🎤 Delivered **50+ technical sessions**
+-  Building full-stack and backend applications
+-  Designing scalable software architectures
+-  Working with React, TypeScript, Node.js and REST APIs
+-  Designing and working with MongoDB and SQL databases
+-  Strengthening Data Structures & Algorithms
+-  Exploring System Design, HLD and scalable architectures
+-  Mentored **5,000+ students & working professionals**
+-  Judged **32+ hackathons**
+-  Delivered **50+ technical sessions**
 
 ---
 
-## 🧠 Engineering Philosophy
+##  Engineering Philosophy
 
 > **Don't just learn technologies. Learn how systems work.**
 
@@ -78,7 +78,7 @@ My engineering focus is on building systems that are:
 
 ## 🛠️ Technology Stack
 
-### 💻 Languages
+###  Languages
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
@@ -86,7 +86,7 @@ My engineering focus is on building systems that are:
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
 </p>
 
-### 🎨 Frontend Engineering
+###  Frontend Engineering
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -95,7 +95,7 @@ My engineering focus is on building systems that are:
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
 </p>
 
-### ⚙️ Backend Engineering
+###  Backend Engineering
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
@@ -103,7 +103,7 @@ My engineering focus is on building systems that are:
   <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square" />
 </p>
 
-### 🗄️ Databases
+###  Databases
 
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
@@ -111,7 +111,7 @@ My engineering focus is on building systems that are:
   <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" />
 </p>
 
-### 🏗️ Architecture & Computer Science
+###  Architecture & Computer Science
 
 <p>
   <img src="https://img.shields.io/badge/System_Design-1F2937?style=flat-square" />
@@ -122,7 +122,7 @@ My engineering focus is on building systems that are:
   <img src="https://img.shields.io/badge/API_Design-111827?style=flat-square" />
 </p>
 
-### 🔧 Tools
+###  Tools
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
@@ -132,7 +132,7 @@ My engineering focus is on building systems that are:
 
 ---
 
-## 🏗️ Engineering Focus
+##  Engineering Focus
 
 ### Full-Stack Engineering
 
@@ -166,9 +166,9 @@ Currently focused on designing and understanding systems involving:
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🍽️ Khana Khazana
+###  Khana Khazana
 
 **Full-Stack Food Ordering & Restaurant Platform**
 
@@ -188,17 +188,17 @@ MongoDB
 
 #### Key Features
 
-- 🍔 Online food ordering
-- 🪑 Restaurant table reservations
-- 🕐 Time-slot management
-- 🔐 Authentication & authorization
-- 🗄️ Database-driven architecture
-- 🔌 REST API integration
-- 📦 Modular application structure
+-  Online food ordering
+-  Restaurant table reservations
+-  Time-slot management
+-  Authentication & authorization
+-  Database-driven architecture
+-  REST API integration
+-  Modular application structure
 
 ---
 
-### 💬 Real-Time Chat Application
+###  Real-Time Chat Application
 
 **MERN-based real-time communication platform**
 
@@ -214,51 +214,51 @@ MongoDB
 
 ---
 
-### 🏥 City Hospital Management Platform
+###  City Hospital Management Platform
 
 **Django-based healthcare management platform**
 
 #### Core Features
 
-- 👨‍⚕️ Doctor appointment booking
-- 🚑 Ambulance booking
-- 🏥 Medical check-up registration
-- 💬 Medical query support
-- 🔐 User authentication
-- 🗄️ Database-driven architecture
+-  Doctor appointment booking
+-  Ambulance booking
+-  Medical check-up registration
+-  Medical query support
+-  User authentication
+-  Database-driven architecture
 
 ---
 
-## 🏆 Achievements
+##  Achievements
 
 <p align="center">
 
 | Achievement | Impact |
 |:---|---:|
-| 👨‍🏫 Students & Professionals Mentored | **5,000+** |
-| 🏆 Hackathons Judged | **32+** |
-| 🎤 Technical Sessions Delivered | **50+** |
-| 💻 Full-Stack Development Experience | **2+ Years** |
-| 🏗️ System Design & Architecture | **Active Focus** |
+|  Students & Professionals Mentored | **5,000+** |
+|  Hackathons Judged | **32+** |
+|  Technical Sessions Delivered | **50+** |
+|  Full-Stack Development Experience | **2+ Years** |
+|  System Design & Architecture | **Active Focus** |
 
 </p>
 
 ---
 
-## 👨‍🏫 Mentorship & Community
+##  Mentorship & Community
 
 Beyond software development, I actively contribute to the developer community.
 
-- 👨‍🏫 Mentored **5,000+ students and working professionals**
-- 🏆 Judged **32+ hackathons**
-- 🎤 Conducted **50+ technical sessions**
-- 💡 Help developers understand concepts beyond syntax
-- 🏗️ Focus on architecture, problem solving and engineering thinking
-- 🚀 Encourage developers to think like **Software Engineers**, not just developers
+-  Mentored **5,000+ students and working professionals**
+-  Judged **32+ hackathons**
+-  Conducted **50+ technical sessions**
+-  Help developers understand concepts beyond syntax
+-  Focus on architecture, problem solving and engineering thinking
+-  Encourage developers to think like **Software Engineers**, not just developers
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=pratyushmishraaa&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true" height="180" />
@@ -271,7 +271,7 @@ Beyond software development, I actively contribute to the developer community.
 
 ---
 
-## 🏅 GitHub Achievements
+##  GitHub Achievements
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=pratyushmishraaa&theme=flat&no-frame=true&no-bg=true&margin-w=10&row=1" />
@@ -279,7 +279,7 @@ Beyond software development, I actively contribute to the developer community.
 
 ---
 
-## 📈 GitHub Activity
+##  GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=pratyushmishraaa&hide_border=true&area=true" />
@@ -287,7 +287,7 @@ Beyond software development, I actively contribute to the developer community.
 
 ---
 
-## 🎯 Current Focus
+##  Current Focus
 
 ```text
                     SOFTWARE ENGINEERING
@@ -306,22 +306,22 @@ Beyond software development, I actively contribute to the developer community.
 
 ---
 
-## 📚 Areas I'm Exploring
+##  Areas I'm Exploring
 
-- 🏗️ System Design
-- 🌐 Distributed Systems
-- ⚙️ Backend Architecture
-- 🔌 API Design
-- 🗄️ Database Design
-- ⚡ Performance Engineering
-- 🔐 Application Security
-- 📈 Scalability & Reliability
-- 🧠 Data Structures & Algorithms
-- 🔷 TypeScript & Modern JavaScript
+-  System Design
+-  Distributed Systems
+-  Backend Architecture
+-  API Design
+-  Database Design
+-  Performance Engineering
+-  Application Security
+-  Scalability & Reliability
+-  Data Structures & Algorithms
+-  TypeScript & Modern JavaScript
 
 ---
 
-## 💼 Professional Interests
+##  Professional Interests
 
 I'm interested in opportunities involving:
 
@@ -329,7 +329,7 @@ I'm interested in opportunities involving:
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pratyush-mishraa/">
@@ -356,5 +356,5 @@ I'm interested in opportunities involving:
 </p>
 
 <p align="center">
-  ⭐ If you find my work useful, consider starring my repositories.
+   If you find my work useful, consider starring my repositories.
 </p>
